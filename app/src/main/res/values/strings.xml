@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">KineFrame</string>
+    <string name="nav_studio">Studio</string>
+    <string name="nav_templates">Templat</string>
+    <string name="nav_library">Koleksi</string>
+    <string name="action_export">Ekspor</string>
+    <string name="action_add_photos">Tambah Foto</string>
+    <string name="action_play">Putar pratinjau</string>
+    <string name="action_pause">Jeda pratinjau</string>
+    <string name="action_share">Bagikan</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_use_template">Gunakan Templat</string>
+    <string name="action_apply_suggestion">Terapkan Saran</string>
+    <string name="tool_motion">Gerak</string>
+    <string name="tool_style">Gaya</string>
+    <string name="tool_transition">Transisi</string>
+    <string name="tool_text">Teks</string>
+    <string name="tool_ai">AI Saran</string>
+    <string name="export_rendering_title">Merender Video MP4…</string>
+    <string name="export_done_title">Video Siap!</string>
+    <string name="export_error_title">Gagal Mengekspor</string>
+    <string name="export_saved_gallery">Tersimpan ke Movies/KineFrame dan Koleksi.</string>
+    <string name="export_saved_local">Tersimpan di Koleksi aplikasi.</string>
+    <string name="ai_firebase_notice">Fitur AI memerlukan Firebase. Saat ini saran di bawah menggunakan contoh bawaan.</string>
+    <string name="library_empty_title">Belum ada video</string>
+    <string name="library_empty_desc">Atur animasi foto di Studio lalu tekan Ekspor untuk membuat video MP4 pertamamu.</string>
+    <string name="templates_subtitle">Pilih resep gerakan siap pakai lalu terapkan ke fotomu dalam satu ketukan.</string>
+    <string name="cd_aspect_ratio">Pilih rasio video</string>
+    <string name="cd_move_left">Geser klip ke kiri</string>
+    <string name="cd_move_right">Geser klip ke kanan</string>
+    <string name="cd_remove_clip">Hapus klip</string>
+    <string name="cd_duplicate_clip">Duplikasi klip</string>
+</resources>
